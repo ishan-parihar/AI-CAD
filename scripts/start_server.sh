@@ -1,6 +1,6 @@
 #!/bin/bash
 
-cd /home/ishanp/Documents/GitHub/AI-CAD/backend
+cd "$(dirname "$0")/../backend"
 export PORT=8101
 export PYTHONPATH="$PWD/src"
 

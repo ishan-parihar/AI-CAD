@@ -3,6 +3,7 @@
 Comprehensive test for frontend stability fixes
 """
 
+import os
 import requests
 import subprocess
 import time
@@ -51,9 +52,10 @@ def test_frontend_build():
     print("\n🔍 Testing frontend build...")
     
     try:
+        frontend_dir = os.path.join(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."), "frontend")
         result = subprocess.run(
-            ['cd /home/ishanp/Documents/GitHub/AI-CAD/frontend && npm run build'],
-            shell=True, capture_output=True, text=True, timeout=60
+            ["npm", "run", "build"],
+            cwd=frontend_dir, capture_output=True, text=True, timeout=60
         )
         
         if result.returncode == 0:

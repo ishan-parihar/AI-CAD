@@ -6,7 +6,7 @@ Demonstrates the core issue identified in the audit report
 
 import sys
 import os
-sys.path.append('/home/ishanp/Documents/GitHub/AI-CAD/backend')
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..") + "/backend")
 
 def main():
     print("=" * 60)
@@ -15,7 +15,7 @@ def main():
     
     # Test 1: Check orphaned files
     print("\n1. Checking for orphaned DXF files...")
-    outputs_dir = "/home/ishanp/Documents/GitHub/AI-CAD/backend/outputs"
+    outputs_dir = os.path.join(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."), "backend", "outputs")
     
     if os.path.exists(outputs_dir):
         plan_dirs = [d for d in os.listdir(outputs_dir) 

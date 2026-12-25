@@ -4,10 +4,11 @@
 const DxfParser = require('dxf-parser');
 
 const fs = require('fs');
+const path = require('path');
 
 function testDxfParser() {
     const planId = "471bfe76-0102-4317-ad0b-8634d75cec43";
-    const dxfFile = `/home/ishanp/Documents/GitHub/AI-CAD/backend/outputs/${planId}/Anees.dxf`;
+    const dxfFile = path.join(__dirname, "..", "backend", "outputs", planId, "Anees.dxf");
     
     console.log(`🔍 Testing dxf-parser with plan: ${planId}`);
     

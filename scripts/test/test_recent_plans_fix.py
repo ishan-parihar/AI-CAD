@@ -73,7 +73,7 @@ def test_frontend_build():
     """Test frontend builds without errors"""
     print("\n🔍 Testing frontend build...")
     try:
-        frontend_dir = Path("/home/ishanp/Documents/GitHub/AI-CAD/frontend")
+        frontend_dir = Path(__file__).resolve().parents[2] / "frontend"
         if (frontend_dir / ".next").exists():
             print("✅ Frontend build directory exists")
             return True

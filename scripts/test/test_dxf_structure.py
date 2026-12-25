@@ -15,7 +15,7 @@ def test_dxf_structure():
     """Test the raw structure of the DXF file to understand coordinate storage"""
     
     plan_id = "471bfe76-0102-4317-ad0b-8634d75cec43"
-    output_dir = "/home/ishanp/Documents/GitHub/AI-CAD/backend/outputs"
+    output_dir = os.path.join(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."), "backend", "outputs")
     
     print(f"🔍 Testing DXF structure for plan: {plan_id}")
     

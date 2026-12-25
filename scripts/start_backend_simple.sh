@@ -1,6 +1,6 @@
 #!/bin/bash
 
-cd /home/ishanp/Documents/GitHub/AI-CAD/backend
+cd "$(dirname "$0")/../backend"
 
 echo "Starting AI-CAD Backend Server..."
 export PORT=8101

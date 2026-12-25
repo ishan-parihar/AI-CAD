@@ -48,7 +48,7 @@ def test_frontend_build():
     print("\n🔍 Testing frontend build...")
     
     try:
-        frontend_dir = "/home/ishanp/Documents/GitHub/AI-CAD/frontend"
+        frontend_dir = os.path.join(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."), "frontend")
         os.chdir(frontend_dir)
         
         # Run build command
@@ -76,7 +76,7 @@ def check_file_modifications():
     fixes_ok = True
     
     # Check WebSocket hook fixes
-    ws_hook_path = "/home/ishanp/Documents/GitHub/AI-CAD/frontend/src/hooks/useWebSocket.ts"
+    ws_hook_path = os.path.join(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."), "frontend", "src", "hooks", "useWebSocket.ts")
     try:
         with open(ws_hook_path, 'r') as f:
             ws_content = f.read()
@@ -91,7 +91,7 @@ def check_file_modifications():
         fixes_ok = False
     
     # Check DXF viewer fixes
-    dxf_viewer_path = "/home/ishanp/Documents/GitHub/AI-CAD/frontend/src/components/cad/DXFViewer.tsx"
+    dxf_viewer_path = os.path.join(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."), "frontend", "src", "components", "cad", "DXFViewer.tsx")
     try:
         with open(dxf_viewer_path, 'r') as f:
             dxf_content = f.read()

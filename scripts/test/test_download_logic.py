@@ -3,7 +3,7 @@
 
 import sys
 import os
-sys.path.append('/home/ishanp/Documents/GitHub/AI-CAD/backend')
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..") + "/backend")
 
 # Test database connection and plan retrieval
 try:

@@ -3,6 +3,7 @@
 Final validation test for Recent Plans and DXF Viewer fixes
 """
 
+import os
 import requests
 import json
 
@@ -59,7 +60,7 @@ def test_frontend_files():
     
     try:
         # Check dashboard page has download function
-        dashboard_path = "/home/ishanp/Documents/GitHub/AI-CAD/frontend/src/app/(dashboard)/dashboard/page.tsx"
+        dashboard_path = os.path.join(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."), "frontend", "src", "app", "(dashboard)", "dashboard", "page.tsx")
         with open(dashboard_path, 'r') as f:
             dashboard_content = f.read()
             
@@ -70,7 +71,7 @@ def test_frontend_files():
             return False
         
         # Check DXF viewer uses API client
-        dxf_viewer_path = "/home/ishanp/Documents/GitHub/AI-CAD/frontend/src/components/cad/DXFViewer.tsx"
+        dxf_viewer_path = os.path.join(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."), "frontend", "src", "components", "cad", "DXFViewer.tsx")
         with open(dxf_viewer_path, 'r') as f:
             dxf_content = f.read()
             
@@ -81,7 +82,7 @@ def test_frontend_files():
             return False
         
         # Check plan detail page uses API client
-        plan_detail_path = "/home/ishanp/Documents/GitHub/AI-CAD/frontend/src/app/(dashboard)/plans/[id]/page.tsx"
+        plan_detail_path = os.path.join(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."), "frontend", "src", "app", "(dashboard)", "plans", "[id]", "page.tsx")
         with open(plan_detail_path, 'r') as f:
             plan_detail_content = f.read()
             

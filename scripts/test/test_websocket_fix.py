@@ -18,7 +18,7 @@ def start_backend():
     global backend_process
     print("Starting backend server...")
     
-    backend_dir = "/home/ishanp/Documents/GitHub/AI-CAD/backend"
+    backend_dir = os.path.join(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."), "backend")
     env = os.environ.copy()
     env["PYTHONPATH"] = f"{backend_dir}/src"
     

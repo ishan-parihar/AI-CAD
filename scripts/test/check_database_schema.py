@@ -3,14 +3,15 @@
 
 import sys
 import os
-sys.path.append('/home/ishanp/Documents/GitHub/AI-CAD/backend')
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[2] / "backend"))
 
 try:
     from src.database.database import engine, Base
     import sqlite3
     
     # Check SQLite database directly
-    db_path = "/home/ishanp/Documents/GitHub/AI-CAD/backend/aicad.db"
+    db_path = str(Path(__file__).resolve().parents[2] / "backend" / "aicad.db")
     print(f"Database path: {db_path}")
     print(f"Database exists: {os.path.exists(db_path)}")
     

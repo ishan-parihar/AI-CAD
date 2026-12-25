@@ -4,7 +4,7 @@
 
 1. **Start the servers:**
    ```bash
-   cd /home/ishanp/Documents/GitHub/AI-CAD
+   cd AI-CAD
    ./run.sh
    ```
 

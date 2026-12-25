@@ -3,7 +3,7 @@
 
 echo "🚀 Starting AI-CAD Backend..."
 
-cd /home/ishanp/Documents/GitHub/AI-CAD/backend
+cd "$(dirname "$0")/../backend"
 
 # Kill any existing processes
 pkill -f "uvicorn src.main:app" 2>/dev/null
